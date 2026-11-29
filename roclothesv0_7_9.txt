@@ -466,167 +466,6 @@ do
 			for k = 1, #data do
 				local v = map[data:byte(k)]
 				if v then
-					buf = buf *  "11725818007.png",
-	"117979897155395.mesh", "118273968520530.mesh", "118417825061565.mesh", "119168308079386.mesh",
-	"12005265476.mesh", "12038926049.png", "12038931250.png", "121510175745378.mesh", "12157209535.mesh",
-	"124409748030346.mesh", "12488261246.mesh", "125202318335961.mesh", "12576150000.mesh", "12625658678.mesh",
-	"12662159629.mesh", "12662175794.png", "12720313083.mesh", "12755883933.mesh", "12776336375.mesh",
-	"12921742575.mesh", "12921743140.mesh", "13050350514.mesh", "13076200715.mesh", "13085030579.mesh",
-	"13181228593.mesh", "13181475635.mesh", "13181475636.mesh", "13181475662.mesh", "13181475663.mesh",
-	"132249088742638.mesh", "132922517258698.mesh", "133621335195542.mesh", "134989273944289.mesh",
-	"135377483286145.mesh", "135832822984550.mesh", "13755434958.mesh", "137558328898044.mesh",
-	"13779756939.mesh", "13779756984.mesh", "13779805157.mesh", "13779805168.mesh", "13779954418.png",
-	"137906463544311.mesh", "139687389487082.mesh", "140686130941738.mesh", "15333488402.mesh",
-	"15333488459.mesh", "15640279907.mesh", "15640502788.mesh", "15649620886.mesh", "15689547567.mesh",
-	"15689547573.mesh", "16235774309.png", "17108921539.mesh", "17108921543.mesh", "17108921573.mesh",
-	"17108921578.mesh", "17633723189.mesh", "17633756976.mesh", "17633771118.mesh", "17633784085.mesh",
-	"17645666081.mesh", "17645756055.mesh", "17873855280.mesh", "17873855289.mesh", "17873855309.mesh",
-	"17873855318.mesh", "17873855322.mesh", "187645444.png", "18890901224.mesh", "227430350.mesh",
-	"395191839.png", "4342469442.mesh", "4487737814.mesh", "4503276365.png", "4596067364.mesh",
-	"4729777667.mesh", "4803707231.mesh", "4857299880.mesh", "4932869451.mesh", "5270413632.mesh",
-	"5270413797.mesh", "5270413936.mesh", "5270415437.mesh", "5385291202.mesh", "5620377615.mesh",
-	"5971239783.mesh", "6143427747.mesh", "6143439194.mesh", "6237701996.png", "6237876025.mesh",
-	"6297176322.mesh", "6297229742.mesh", "6349489786.mesh", "6445852322.mesh", "6491183076.mesh",
-	"6552973009.mesh", "6552973038.png", "6567308335.mesh", "6567309030.mesh", "6667257628.png",
-	"6668707772.mesh", "6671745090.mesh", "6671818838.mesh", "6697964510.mesh", "6720355129.mesh",
-	"6721513769.mesh", "6721517477.mesh", "6745689310.mesh", "6747382163.mesh", "6755484302.mesh",
-	"6755486346.mesh", "6755487288.mesh", "6755487966.mesh", "6755488785.mesh", "6755489604.mesh",
-	"6755507454.mesh", "6755508155.mesh", "6755510910.mesh", "6755510955.png", "6755511825.mesh",
-	"6755512558.mesh", "6755512610.png", "6755513230.mesh", "6764749054.mesh", "6764807950.mesh",
-	"6771341341.mesh", "6771345897.mesh", "6771356972.mesh", "6773710025.mesh", "6858823726.mesh",
-	"6859161870.mesh", "6860787685.mesh", "6860788547.mesh", "6861074681.mesh", "6866262171.mesh",
-	"6866883591.mesh", "6866883603.png", "6867647037.mesh", "6885999097.mesh", "6888586040.png",
-	"6976475976.mesh", "7004863745.mesh", "7004864019.mesh", "7063311226.mesh", "709231552.png",
-	"70940280228860.mesh", "71484235609105.mesh", "7220038121.mesh", "7223274409.mesh", "7332360863.mesh",
-	"7332415457.mesh", "739677490.png", "74679705510743.mesh", "74969809748782.mesh", "75884203722318.mesh",
-	"7601850077.mesh", "7606070501.mesh", "76388853104288.mesh", "7660134717.mesh", "77243828023597.mesh",
-	"77284727360409.mesh", "7791686946.mesh", "7829803053.mesh", "7830502633.mesh", "7830512024.mesh",
-	"78553849357163.mesh", "79202531181173.mesh", "7980629618.mesh", "8131038954.png", "8154821502_boo1.mesh",
-	"8154822116_boo2.mesh", "8184647568.mesh", "8184767343.png", "8279606564.mesh", "8313398067.mesh",
-	"8313398285.mesh", "83504910801572.mesh", "83679944172074.mesh", "8371312822.mesh", "8447851356.mesh",
-	"8447877878.mesh", "8477756263 (1).mesh", "8477756263.mesh", "85193503766229.mesh", "85233396977100.mesh",
-	"8533956808.mesh", "8533957053.mesh", "8533957322.mesh", "8533957545.mesh", "8592346019.mesh",
-	"8592346452.mesh", "8609086938.mesh", "8609087425.mesh", "8708773284.mesh", "8708773488.mesh",
-	"8708773674.mesh", "8745487512.mesh", "8811986211.mesh", "8811987828.mesh", "8811988165.mesh",
-	"8811988447.mesh", "8863941262.mesh", "8863945719.mesh", "8863959589.mesh", "8863962668.mesh",
-	"8863964841.mesh", "8863966579.mesh", "8863982580.mesh", "8863985603.mesh", "8896526539.mesh",
-	"8896526740.mesh", "8896528338.mesh", "8896528503.mesh", "8914802954.mesh", "8915312502.mesh",
-	"8915312843.mesh", "8964755042.mesh", "8964769902.mesh", "8964769904.mesh", "8965126164.mesh",
-	"9020948490.mesh", "9033508047.mesh", "9033511985.mesh", "9033680123.mesh", "9033692280.mesh",
-	"9033714666.mesh", "9033822343.mesh", "9033858168.mesh", "9033874623.mesh", "9033906005.mesh",
-	"90596906849364.mesh", "9065282081.png", "9067190251.mesh", "9067191575.mesh", "9067214532.mesh",
-	"92232607522801.mesh", "92395350432537.mesh", "9286995426.mesh", "9329354422.mesh", "93314074748372.mesh",
-	"93789077116999.mesh", "9513009034.mesh", "9522843947.mesh", "95320080609346.mesh", "9533965499.mesh",
-	"9534436982.mesh", "9730141165.mesh", "9738589498.mesh", "9739471829.mesh", "9752288922.mesh",
-	"97919823001964.mesh", "9867233353.mesh", "9867233360.mesh", "9867233367.mesh", "99196487433776.mesh",
-	"OX_7115693161.mesh", "OX_7115703261.mesh", "RoCat Balls.mesh", "RoCat Cock.mesh", "RoCat Cocktip.mesh",
-	"Sound/Cum/1.mp3", "Sound/Cum/2.mp3", "Sound/Cum/3.mp3", "Sound/Cum/4.mp3", "Sound/Heal/Heal1.mp3",
-	"Sound/Heal/Heal2.mp3", "Sound/Heal/Heal3.mp3", "Sound/Heal/Heal4.mp3", "Sound/Moan/1.ogg",
-	"Sound/Moan/2.ogg", "Sound/Moan/3.ogg", "Sound/Moan/4.ogg", "Sound/Moan/5.ogg", "Sound/Moan/6.ogg",
-	"Sound/Moan/7.ogg", "Sound/Moan/8.ogg", "Sound/Slap/1.mp3", "Sound/Slap/2.mp3", "Sound/Slap/3.mp3",
-	"Sound/Slap/4.mp3", "Sound/Slap/5.mp3", "Sound/Slap/6.mp3", "Sound/Slap/7.mp3", "Sound/Slap/8.mp3",
-	"Sound/Slap/9.mp3", "Sound/Slap/Wet/1.wav", "Sound/Slap/Wet/2.wav", "Sound/Slap/Wet/3.wav",
-	"Sound/Slap/Wet/4.wav", "Sound/Slide/1.mp3", "Sound/Slide/2.mp3", "Sound/Slide/3.mp3", "Sound/Slide/4.mp3",
-	"Sound/Slide/5.mp3", "Sound/Slide/6.mp3", "Sound/Slide/7.mp3", "Sound/Slide/8.mp3", "Sound/Slide/9.mp3",
-	"Sound/Suck/1.mp3", "Sound/Suck/10.mp3", "Sound/Suck/11.mp3", "Sound/Suck/12.mp3", "Sound/Suck/13.mp3",
-	"Sound/Suck/14.mp3", "Sound/Suck/2.mp3", "Sound/Suck/3.mp3", "Sound/Suck/4.mp3", "Sound/Suck/5.mp3",
-	"Sound/Suck/6.mp3", "Sound/Suck/7.mp3", "Sound/Suck/8.mp3", "Sound/Suck/9.mp3", "Sound/Tear/Tear1.mp3",
-	"Sound/Tear/Tear2.mp3", "Sound/Tear/Tear3.mp3", "colorableFreckles.png", "easter_balls_better.png",
-	"leftlegtype2.mesh", "load.png", "loadv3.png", "loadv9.png", "rightlegtype2.mesh",
-}
-
-local LOADER_FAILED = false
-do
-	local gui, status
-	local okL, errL = pcall(function()
-		local function MissingFiles()
-			local list = {}
-			for _, name in ipairs(REQUIRED_FILES) do
-				if not (isfile and isfile(FOLDER .. "/" .. name)) then table.insert(list, name) end
-			end
-			return list
-		end
-		local function PackMarker(i) return FOLDER .. "/_done_" .. string.format("%02d", i) end
-
-		-- ---------- หน้าจอ (ดีไซน์มินิมอล: โลโก้ + ลูกกลมเรืองแสงลอยขึ้น + แถบบาง + เครดิตสลับ) ----------
-		local TweenService = game:GetService("TweenService")
-		local function circle(f) Instance.new("UICorner", f).CornerRadius = UDim.new(1, 0) end
-		gui = Instance.new("ScreenGui")
-		gui.Name = "RoClothesLoader"
-		gui.IgnoreGuiInset = true
-		gui.DisplayOrder = 999999
-		gui.ResetOnSpawn = false
-		gui.Parent = game:GetService("CoreGui")
-		local bg = Instance.new("Frame", gui)
-		bg.Size = UDim2.new(1, 0, 1, 0)
-		bg.BackgroundColor3 = Color3.new(1, 1, 1)
-		bg.BorderSizePixel = 0
-		bg.Active = true
-		local grad = Instance.new("UIGradient", bg)
-		grad.Rotation = 90
-		grad.Color = ColorSequence.new(Color3.fromRGB(16, 16, 20), Color3.fromRGB(0, 0, 0))
-
-		-- ลูกกลมเรืองแสงเล็กๆ ลอยขึ้นช้าๆ
-		local fx = Instance.new("Frame", bg)
-		fx.Size = UDim2.new(1, 0, 1, 0)
-		fx.BackgroundTransparency = 1
-		fx.ClipsDescendants = true
-		fx.ZIndex = 1
-		task.spawn(function()
-			local rng = Random.new()
-			local alive = 0
-			while gui and gui.Parent do
-				if alive < 22 then
-					alive += 1
-					local size = rng:NextInteger(3, 8)
-					local x = rng:NextNumber(0.03, 0.97)
-					local dur = rng:NextNumber(6, 11)
-					local orb = Instance.new("Frame")
-					orb.AnchorPoint = Vector2.new(0.5, 0.5)
-					orb.Size = UDim2.fromOffset(size, size)
-					orb.Position = UDim2.new(x, 0, 1.05, 0)
-					orb.BackgroundColor3 = Color3.fromRGB(235, 235, 240)
-					orb.BackgroundTransparency = rng:NextNumber(0.25, 0.6)
-					orb.BorderSizePixel = 0
-					orb.ZIndex = 1
-					circle(orb)
-					local halo = Instance.new("Frame", orb)
-					halo.AnchorPoint = Vector2.new(0.5, 0.5)
-					halo.Position = UDim2.new(0.5, 0, 0.5, 0)
-					halo.Size = UDim2.new(3.2, 0, 3.2, 0)
-					halo.BackgroundColor3 = orb.BackgroundColor3
-					halo.BackgroundTransparency = 0.9
-					halo.BorderSizePixel = 0
-					circle(halo)
-					orb.Parent = fx
-					local info = TweenInfo.new(dur, Enum.EasingStyle.Sine, Enum.EasingDirection.Out)
-					local t = TweenService:Create(orb, info, { Position = UDim2.new(x + rng:NextNumber(-0.05, 0.05), 0, -0.08, 0), BackgroundTransparency = 1 })
-					TweenService:Create(halo, info, { BackgroundTransparency = 1 }):Play()
-					t.Completed:Connect(function()
-						alive -= 1
-						orb:Destroy()
-					end)
-					t:Play()
-				end
-				task.wait(rng:NextNumber(0.15, 0.35))
-			end
-		end)
-
-		-- โลโก้ (รูปจาก LOGO_B64 ถ้าไม่มีใช้วงแหวนไปก่อน) + แสงเรืองที่เต้นช้าๆ
-		local function b64decode(data)
-			local okB, res = pcall(function()
-				if crypt and crypt.base64decode then return crypt.base64decode(data) end
-				if base64_decode then return base64_decode(data) end
-				if base64 and base64.decode then return base64.decode(data) end
-			end)
-			if okB and type(res) == "string" and #res > 0 then return res end
-			local chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
-			local map = {}
-			for k = 1, 64 do map[chars:byte(k)] = k - 1 end
-			local out, n, buf, bits = {}, 0, 0, 0
-			for k = 1, #data do
-				local v = map[data:byte(k)]
-				if v then
 					buf = buf * 64 + v
 					bits += 6
 					if bits >= 8 then
@@ -1001,138 +840,6 @@ do
 	end
 end
 if LOADER_FAILED then error("RoClothes: โหลดไฟล์ไม่สำเร็จ ลองรันใหม่อีกครั้ง", 0) end
-
--- ===== ปุ่ม R6: แปลงตัวละครของเราเป็น R6 (เห็นเฉพาะฝั่งเรา คนอื่นยังเห็นตัวเดิม) =====
-do
-	pcall(function()
-		local Players = game:GetService("Players")
-		local RunService = game:GetService("RunService")
-		local LP = Players.LocalPlayer
-		local gui = Instance.new("ScreenGui")
-		gui.Name = "RoClothesR6"
-		gui.ResetOnSpawn = false
-		gui.DisplayOrder = 100
-		-- gui.Parent = game:GetService("CoreGui")
-		local btn = Instance.new("TextButton", gui)
-		btn.AnchorPoint = Vector2.new(0, 0.5)
-		btn.Position = UDim2.new(0, 8, 0.5, 0)
-		btn.Size = UDim2.fromOffset(64, 36)
-		btn.BackgroundColor3 = Color3.fromRGB(20, 20, 24)
-		btn.BackgroundTransparency = 0.15
-		btn.TextColor3 = Color3.fromRGB(235, 235, 240)
-		btn.TextSize = 18
-		btn.Text = "R6"
-		Instance.new("UICorner", btn).CornerRadius = UDim.new(0, 18)
-		local stroke = Instance.new("UIStroke", btn)
-		stroke.Color = Color3.fromRGB(235, 235, 240)
-		stroke.Transparency = 0.6
-		local toast = Instance.new("TextLabel", gui)
-		toast.AnchorPoint = Vector2.new(0, 0.5)
-		toast.Position = UDim2.new(0, 80, 0.5, 0)
-		toast.Size = UDim2.fromOffset(240, 36)
-		toast.BackgroundColor3 = Color3.fromRGB(20, 20, 24)
-		toast.BackgroundTransparency = 0.15
-		toast.TextColor3 = Color3.fromRGB(235, 235, 240)
-		toast.TextSize = 16
-		toast.TextWrapped = true
-		toast.Visible = false
-		Instance.new("UICorner", toast).CornerRadius = UDim.new(0, 12)
-		local function say(text)
-			toast.Text = text
-			toast.Visible = true
-			task.delay(3.5, function()
-				if toast.Text == text then toast.Visible = false end
-			end)
-		end
-
-		local busy = false
-		local function MakeR6()
-			local char = LP.Character
-			local hum = char and char:FindFirstChildOfClass("Humanoid")
-			local root = char and char:FindFirstChild("HumanoidRootPart")
-			if not hum or not root then return say("ไม่เจอตัวละคร") end
-			if hum.RigType == Enum.HumanoidRigType.R6 then return say("ตัวละครเป็น R6 อยู่แล้ว") end
-			say("กำลังสร้างตัวละคร R6...")
-			local desc
-			pcall(function() desc = hum:GetAppliedDescription() end)
-			if not desc then pcall(function() desc = Players:GetHumanoidDescriptionFromUserId(LP.UserId) end) end
-			if not desc then return say("อ่านหน้าตาตัวละครไม่ได้") end
-			local okM, model = pcall(function() return Players:CreateHumanoidModelFromDescription(desc, Enum.HumanoidRigType.R6) end)
-			local newHum = okM and model and model:FindFirstChildOfClass("Humanoid")
-			if not newHum then return say("สร้างตัวละคร R6 ไม่ได้") end
-			local cf = root.CFrame
-			newHum.WalkSpeed = hum.WalkSpeed
-			newHum.JumpPower = hum.JumpPower
-			model.Name = char.Name
-			model:PivotTo(cf)
-			-- ซ่อนตัวละครเดิม (ไม่ทำลาย)
-			for _, d in ipairs(char:GetDescendants()) do
-				if d:IsA("BasePart") then
-					pcall(function()
-						d.Transparency = 1
-						d.CanCollide = false
-					end)
-				elseif d:IsA("Decal") then
-					pcall(function() d.Transparency = 1 end)
-				end
-			end
-			model.Parent = workspace
-			local okC = pcall(function() LP.Character = model end)
-			if not okC then
-				model:Destroy()
-				return say("ตั้งตัวละครใหม่ไม่ได้")
-			end
-			workspace.CurrentCamera.CameraSubject = newHum
-
-			-- ท่าทางพื้นฐานของ R6 (เดิน ยืน กระโดด ตก)
-			local animator = newHum:FindFirstChildOfClass("Animator") or Instance.new("Animator", newHum)
-			local ids = { idle = "rbxassetid://180435571", walk = "rbxassetid://180426354", jump = "rbxassetid://125750702", fall = "rbxassetid://180436148" }
-			local tracks = {}
-			for name, id in pairs(ids) do
-				local a = Instance.new("Animation")
-				a.AnimationId = id
-				tracks[name] = animator:LoadAnimation(a)
-			end
-			tracks.idle.Looped = true
-			tracks.walk.Looped = true
-			tracks.fall.Looped = true
-			local current
-			local function play(name)
-				if current == name then return end
-				if current and tracks[current] then tracks[current]:Stop(0.15) end
-				current = name
-				tracks[name]:Play(0.15)
-			end
-			play("idle")
-			local c1 = newHum.StateChanged:Connect(function(_, new)
-				if new == Enum.HumanoidStateType.Jumping then play("jump") end
-			end)
-			local c2 = RunService.Heartbeat:Connect(function()
-				if current == "jump" and newHum.FloorMaterial == Enum.Material.Air then return end
-				if newHum.FloorMaterial == Enum.Material.Air then
-					play("fall")
-				else
-					play(newHum.MoveDirection.Magnitude > 0.1 and "walk" or "idle")
-				end
-			end)
-			model.AncestryChanged:Connect(function(_, parent)
-				if not parent then
-					c1:Disconnect()
-					c2:Disconnect()
-				end
-			end)
-			say("เปลี่ยนเป็น R6 แล้ว")
-		end
-
-		btn.Activated:Connect(function()
-			if busy then return end
-			busy = true
-			local ok, err = pcall(MakeR6)
-			if not ok then say("เกิดข้อผิดพลาด: " .. tostring(err):sub(1, 60)) end
-			busy = false
-		end)
-	end)
-end
 
 local PS = game:GetService("Players")
 local RS = game:GetService("RunService")
@@ -19977,6 +19684,373 @@ function RoClothes(Player)
 
 	local HPButtons = {}
 	function Function.GUIFunc()
+
+		-- ===== MODS: ระบบม็อดแบบไฟล์ (โฟลเดอร์ FOLDER/MODS ไฟล์ .lua ละหนึ่งม็อด ติ๊กเพื่อเปิด) =====
+		if not GUIObject.ButtonFrame:FindFirstChild("Mods") then
+			local MODS_DIR = FOLDER .. "/MODS"
+			local STATE_FILE = MODS_DIR .. "/_state.json"
+			local RED, GREEN, ORANGE = Color3.fromRGB(255, 0, 0), Color3.fromRGB(0, 255, 0), Color3.fromRGB(255, 170, 0)
+
+			-- โฟลเดอร์ + ม็อดตั้งต้น (สร้างให้เมื่อยังไม่มีไฟล์)
+			if makefolder and isfolder then
+				if not isfolder(FOLDER) then pcall(makefolder, FOLDER) end
+				if not isfolder(MODS_DIR) then pcall(makefolder, MODS_DIR) end
+			end
+			-- ลบม็อด R6 แบบสลับตัวละครรุ่นเก่า (ถูกแทนที่ด้วย R15Rig)
+			pcall(function()
+				local old = MODS_DIR .. "/R6.lua"
+				if isfile and isfile(old) and delfile and readfile(old):find("^%-%-@name R6 Model") then delfile(old) end
+			end)
+			local DEFAULT_MODS = { ["R15Rig.lua"] = [==[--@name R15 as R6
+--@desc ทำให้ตัวละคร R15 ใช้กับโมเดลได้เหมือน R6 (ชิ้นส่วนตัวแทนชื่อแบบ R6 + ล็อกข้อต่อ) ติ๊กแล้วกด Execute
+--@api 1
+local RunService = game:GetService("RunService")
+
+-- ตั้งค่า: ชิ้นส่วนตัวแทนแบบ R6 ผูกกับชิ้นส่วน R15 (offset = ขยับตัวแทนเป็นสตั๊ด ในแกนของชิ้นส่วน R15 ถ้าตำแหน่งเยื้องให้แก้ตรงนี้)
+local PROXIES = {
+	{ name = "Torso", anchor = "UpperTorso", size = Vector3.new(2, 2, 1), offset = Vector3.new(0, 0, 0), hide = { "UpperTorso", "LowerTorso" } },
+	{ name = "Left Arm", anchor = "LeftUpperArm", size = Vector3.new(1, 2, 1), offset = Vector3.new(0, 0, 0), hide = { "LeftUpperArm", "LeftLowerArm", "LeftHand" } },
+	{ name = "Right Arm", anchor = "RightUpperArm", size = Vector3.new(1, 2, 1), offset = Vector3.new(0, 0, 0), hide = { "RightUpperArm", "RightLowerArm", "RightHand" } },
+	{ name = "Left Leg", anchor = "LeftUpperLeg", size = Vector3.new(1, 2, 1), offset = Vector3.new(0, 0, 0), hide = { "LeftUpperLeg", "LeftLowerLeg", "LeftFoot" } },
+	{ name = "Right Leg", anchor = "RightUpperLeg", size = Vector3.new(1, 2, 1), offset = Vector3.new(0, 0, 0), hide = { "RightUpperLeg", "RightLowerLeg", "RightFoot" } },
+}
+-- ข้อต่อที่ R6 ไม่มี: ล็อกให้ตรงทุกเฟรม (แขนขาเป็นท่อนเดียวแบบ R6)
+local LOCK = { Waist = true, LeftElbow = true, RightElbow = true, LeftWrist = true, RightWrist = true, LeftKnee = true, RightKnee = true, LeftAnkle = true, RightAnkle = true }
+
+local S = { char = nil, parts = {}, byName = {}, origT = {}, joints = {}, conns = {}, active = false }
+
+local function teardown()
+	for _, c in ipairs(S.conns) do pcall(function() c:Disconnect() end) end
+	for _, p in ipairs(S.parts) do pcall(function() p:Destroy() end) end
+	for part, t in pairs(S.origT) do pcall(function() part.Transparency = t end) end
+	S.conns, S.parts, S.byName, S.origT, S.joints = {}, {}, {}, {}, {}
+	S.char, S.active = nil, false
+end
+
+local function build(ctx, char)
+	local hum = char:FindFirstChildOfClass("Humanoid")
+	if not hum or hum.RigType ~= Enum.HumanoidRigType.R15 then return end -- R6 อยู่แล้ว ไม่ต้องทำอะไร
+	teardown()
+	S.char = char
+	for _, cfg in ipairs(PROXIES) do
+		local anchor = char:WaitForChild(cfg.anchor, 3)
+		if not anchor then
+			ctx.notify("missing " .. cfg.anchor)
+			teardown()
+			return
+		end
+		local p = Instance.new("Part")
+		p.Name = cfg.name
+		p.Size = cfg.size
+		p.Transparency = 1
+		p.CanCollide = false
+		p.CanTouch = false
+		p.CanQuery = false
+		p.Massless = true
+		p.Color = anchor.Color
+		-- วางตัวแทนให้ขอบบนตรงกับขอบบนของชิ้นส่วน R15 (เหมือนจุดไหล่/สะโพกของ R6)
+		p.CFrame = anchor.CFrame * CFrame.new(Vector3.new(0, anchor.Size.Y / 2 - cfg.size.Y / 2, 0) + cfg.offset)
+		p.Parent = char
+		local w = Instance.new("WeldConstraint")
+		w.Part0 = anchor
+		w.Part1 = p
+		w.Parent = p
+		table.insert(S.parts, p)
+		local hideParts = {}
+		for _, n in ipairs(cfg.hide) do
+			local hp = char:FindFirstChild(n)
+			if hp then
+				table.insert(hideParts, hp)
+				S.origT[hp] = hp.Transparency
+			end
+		end
+		S.byName[cfg.name] = { proxy = p, hideParts = hideParts }
+		table.insert(S.conns, anchor:GetPropertyChangedSignal("Color"):Connect(function() p.Color = anchor.Color end))
+	end
+	for _, d in ipairs(char:GetDescendants()) do
+		if d:IsA("Motor6D") and LOCK[d.Name] then table.insert(S.joints, d) end
+	end
+	-- ข้อต่อตรง (ทุกเฟรม หลังแอนิเมชันของเกม)
+	table.insert(S.conns, RunService.RenderStepped:Connect(function()
+		for _, j in ipairs(S.joints) do
+			if j.Parent then j.Transform = CFrame.new() end
+		end
+	end))
+	-- ซ่อน/แสดงร่าง R15 ตามที่สคริปต์สั่งซ่อนชิ้นส่วน R6 (Torso ฯลฯ)
+	table.insert(S.conns, RunService.Heartbeat:Connect(function()
+		local pd = ctx.PlayerData and ctx.PlayerData[ctx.Player.Name]
+		local PT = pd and pd.CurrentPartList and pd.CurrentPartList.ParentTransparency
+		for _, e in pairs(S.byName) do
+			local info = PT and PT[e.proxy]
+			local T = info and info.T
+			for _, hp in ipairs(e.hideParts) do
+				local want = T
+				if want == nil then want = S.origT[hp] end
+				if want ~= nil and hp.Transparency ~= want then hp.Transparency = want end
+			end
+		end
+	end))
+	table.insert(S.conns, char.AncestryChanged:Connect(function(_, parent)
+		if not parent then teardown() end
+	end))
+	S.active = true
+end
+
+return {
+	beforeExecute = function(ctx, character)
+		if ctx.enabled then
+			if S.active and S.char == character and character.Parent then return nil end
+			build(ctx, character)
+		elseif S.active then
+			teardown()
+		end
+		return nil
+	end,
+	onCharacterAdded = function(ctx, char)
+		if S.char and S.char ~= char then teardown() end
+	end,
+}
+]==] }
+			if writefile and isfile then
+				for fname, src in pairs(DEFAULT_MODS) do
+					if not isfile(MODS_DIR .. "/" .. fname) then pcall(writefile, MODS_DIR .. "/" .. fname, src) end
+				end
+			end
+
+			-- ค่าที่ติ๊กไว้ (จำข้ามการรัน)
+			local state = {}
+			if isfile and readfile and isfile(STATE_FILE) then
+				local okS, data = pcall(function() return HS:JSONDecode(readfile(STATE_FILE)) end)
+				if okS and type(data) == "table" then state = data end
+			end
+			local function saveState()
+				if writefile then pcall(writefile, STATE_FILE, HS:JSONEncode(state)) end
+			end
+
+			local function scan()
+				local files = {}
+				if listfiles then
+					local okL, list = pcall(listfiles, MODS_DIR)
+					if okL and type(list) == "table" then
+						for _, path in ipairs(list) do
+							local name = tostring(path):match("([^/\\]+)$")
+							if name and name:lower():match("%.lua$") then files[#files + 1] = name end
+						end
+					end
+				elseif isfile and isfile(MODS_DIR .. "/R6.lua") then
+					files[1] = "R6.lua"
+				end
+				table.sort(files)
+				return files
+			end
+			local function readMeta(src, fname)
+				local meta = { name = (fname:gsub("%.lua$", "")), api = 1 }
+				for line in src:gmatch("[^\r\n]+") do
+					local k, v = line:match("^%-%-@(%w+)%s+(.+)$")
+					if k then
+						if k == "name" then meta.name = v elseif k == "api" then meta.api = tonumber(v) or 1 end
+					elseif not line:match("^%-%-") and line:match("%S") then
+						break
+					end
+				end
+				return meta
+			end
+
+			local loaded, rowOf, metaOf = {}, {}, {}
+			local function flashRow(fname, text)
+				local b = rowOf[fname]
+				if not b then return end
+				b.Text = tostring(text):sub(1, 40)
+				local name = metaOf[fname] and metaOf[fname].name or fname
+				task.delay(2.5, function()
+					if rowOf[fname] == b then b.Text = name end
+				end)
+			end
+			local function makeCtx(fname)
+				local ctx = { Player = Player, Players = PS, enabled = false, Function = Function, GUIObject = GUIObject, PlayerData = PlayerData, FOLDER = FOLDER, MODS_DIR = MODS_DIR }
+				function ctx.notify(text) flashRow(fname, text) end
+				local dataFile = MODS_DIR .. "/_data_" .. fname .. ".json"
+				function ctx.save(key, value)
+					local t = {}
+					if isfile and isfile(dataFile) then pcall(function() t = HS:JSONDecode(readfile(dataFile)) end) end
+					t[key] = value
+					pcall(writefile, dataFile, HS:JSONEncode(t))
+				end
+				function ctx.load(key)
+					if isfile and isfile(dataFile) then
+						local okD, t = pcall(function() return HS:JSONDecode(readfile(dataFile)) end)
+						if okD and type(t) == "table" then return t[key] end
+					end
+				end
+				return ctx
+			end
+			-- โหลดโค้ดม็อด (ทำเมื่อติ๊กเท่านั้น) คืน entry ที่มี .err ถ้าพัง
+			local function loadMod(fname)
+				if loaded[fname] then return loaded[fname] end
+				local entry = { fname = fname }
+				loaded[fname] = entry
+				local okR, src = pcall(readfile, MODS_DIR .. "/" .. fname)
+				if not okR or type(src) ~= "string" then
+					entry.err = "read failed"
+					return entry
+				end
+				entry.meta = readMeta(src, fname)
+				if entry.meta.api ~= 1 then
+					entry.err = "API " .. tostring(entry.meta.api) .. " not supported"
+					return entry
+				end
+				local fn, cerr = loadstring(src, "=mod:" .. fname)
+				if not fn then
+					entry.err = tostring(cerr)
+					return entry
+				end
+				local okE, res = pcall(fn)
+				if not okE or type(res) ~= "table" then
+					entry.err = okE and "mod must return a table" or tostring(res)
+					return entry
+				end
+				entry.hooks = res
+				entry.ctx = makeCtx(fname)
+				return entry
+			end
+			local refreshRow
+			local function runHook(entry, hook, ...)
+				if entry.err or not entry.hooks or type(entry.hooks[hook]) ~= "function" then return nil end
+				local okH, res = pcall(entry.hooks[hook], entry.ctx, ...)
+				if not okH then
+					entry.hookErr = tostring(res)
+					refreshRow(entry.fname)
+					return nil
+				end
+				return res
+			end
+			local function setEnabled(fname, on)
+				state[fname] = on and true or false
+				saveState()
+				local entry = on and loadMod(fname) or loaded[fname]
+				if entry and entry.ctx then
+					entry.ctx.enabled = on
+					runHook(entry, on and "onEnable" or "onDisable")
+				end
+			end
+			function refreshRow(fname)
+				local b = rowOf[fname]
+				if not b then return end
+				local e = loaded[fname]
+				local color = (state[fname] == true) and GREEN or RED
+				if e and (e.err or e.hookErr) then color = ORANGE end
+				b.TextColor3 = color
+				b.TextStrokeColor3 = color
+			end
+			local function loadedOrder()
+				local names = {}
+				for fname in pairs(loaded) do names[#names + 1] = fname end
+				table.sort(names)
+				return names
+			end
+
+			-- จุดเกี่ยว: ก่อน/หลัง Execute และตอน Reset
+			local origExecute = Function.CharacterExecute
+			function Function.CharacterExecute(Character, Data, bool)
+				local mine = (Data == Player.Name)
+				if mine then
+					for _, fname in ipairs(loadedOrder()) do
+						local res = runHook(loaded[fname], "beforeExecute", Character)
+						if res then Character = res end
+					end
+				end
+				local r1, r2 = origExecute(Character, Data, bool)
+				if mine then
+					for _, fname in ipairs(loadedOrder()) do runHook(loaded[fname], "afterExecute", Character) end
+				end
+				return r1, r2
+			end
+			local origReset = Function.CharacterReset
+			function Function.CharacterReset(Name, ...)
+				if Name == Player.Name then
+					for _, fname in ipairs(loadedOrder()) do runHook(loaded[fname], "onReset") end
+				end
+				return origReset(Name, ...)
+			end
+			Player.CharacterAdded:Connect(function(char)
+				for _, fname in ipairs(loadedOrder()) do runHook(loaded[fname], "onCharacterAdded", char) end
+			end)
+
+			-- เปิดม็อดที่ติ๊กไว้ตั้งแต่รอบก่อน
+			for _, fname in ipairs(scan()) do
+				if state[fname] == true then
+					local entry = loadMod(fname)
+					if entry.ctx then
+						entry.ctx.enabled = true
+						runHook(entry, "onEnable")
+					end
+				end
+			end
+
+			-- แท็บ Mods + หน้า Mods (ทำสำเนาจากแท็บ/หน้า Recolor ให้หน้าตาเหมือนกัน)
+			local tab = GUIObject.Recolor:Clone()
+			tab.Name = "Mods"
+			tab.LayoutOrder = (GUIObject.Recolor.LayoutOrder or 0) + 1
+			local tabBtn = tab:FindFirstChildOfClass("TextButton")
+			if tabBtn then
+				tabBtn.Name = "ModsButton"
+				tabBtn.Text = "Mods"
+			end
+			tab.Parent = GUIObject.ButtonFrame
+			local page = GUIObject.RecolorFrame:Clone()
+			page.Name = "Mods"
+			local list = page:FindFirstChild("RecolorListFrame")
+			if list then
+				list.Name = "ModsListFrame"
+				for _, c in ipairs(list:GetChildren()) do
+					if not c:IsA("UIGridLayout") and not c:IsA("UIListLayout") and not c:IsA("UIPadding") then c:Destroy() end
+				end
+			end
+			page.Visible = false
+			page.Parent = GUIObject.PageFrame
+			list = list or page
+			-- แถวเต็มความกว้างแบบหน้า Menu (หน้า Recolor เดิมเป็นช่องสี่เหลี่ยมเล็กๆ)
+			local grid = list:FindFirstChildOfClass("UIGridLayout")
+			if grid then
+				grid.CellSize = UDim2.new(0.96, 0, 0.09, 0)
+				grid.CellPadding = UDim2.new(0, 0, 0, 6)
+				grid.HorizontalAlignment = Enum.HorizontalAlignment.Center
+			end
+
+			local buildRows
+			function buildRows()
+				for _, c in ipairs(list:GetChildren()) do
+					if c:IsA("Frame") then c:Destroy() end
+				end
+				rowOf = {}
+				local rf = Function.ButtonCreate("Refresh", list, false)
+				rf.LayoutOrder = 0
+				local rfBtn = rf:FindFirstChildOfClass("TextButton")
+				if rfBtn then
+					rfBtn.MouseButton1Click:Connect(function() task.defer(buildRows) end)
+				end
+				for i, fname in ipairs(scan()) do
+					local okM, src = pcall(readfile, MODS_DIR .. "/" .. fname)
+					metaOf[fname] = readMeta(okM and type(src) == "string" and src or "", fname)
+					local row = Function.ButtonCreate(metaOf[fname].name, list, false)
+					row.Name = fname
+					row.LayoutOrder = i
+					local btn = row:FindFirstChildOfClass("TextButton")
+					if btn then
+						rowOf[fname] = btn
+						refreshRow(fname)
+						btn.MouseButton1Click:Connect(function()
+							setEnabled(fname, not (state[fname] == true))
+							refreshRow(fname)
+							local e = loaded[fname]
+							if e and (e.err or e.hookErr) then flashRow(fname, e.err or e.hookErr) end
+						end)
+					end
+				end
+			end
+			buildRows()
+		end
+
 		for _, Button in pairs(GUIObject.ButtonFrame:GetChildren()) do
 			if Button:FindFirstChildOfClass("TextButton") then
 				Button:FindFirstChildOfClass("TextButton").MouseButton1Click:Connect(function()
