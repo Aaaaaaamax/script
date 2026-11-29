@@ -264,15 +264,14 @@ local PACK_BASE_URL_2 = "https://cdn.jsdelivr.net/gh/Aaaaaaamax/script@main/" --
 local CREDIT_LINES = {
 	"RoClothes — ผู้สร้างต้นฉบับ: Unknowing (discord.gg/HBzvWE6Rp3)",
 	"Mod: discord.gg/k2HbJMY6Fr",
-	"ปรับปรุงเพิ่มเติมโดย : Seppp",
-    "TT : aa_aa_aa_asa_aa_aa_aa",
+	"ตัวโหลดไฟล์ / ปรับปรุงเพิ่มเติม : Seppp",
 }
 local SPLASH_SECONDS = 3          -- รันรอบต่อไป: แสดงหน้าจอเครดิตกี่วินาทีก่อนสคริปต์เริ่มทำงาน
 local LOGO_B64 = ""       -- รูปโลโก้แบบ base64 (เว้นว่าง = ใช้วงแหวนแทนไปก่อน)
 local LOGO_ROUND = true   -- true = ตัดรูปเป็นวงกลม
 local LOGO_URL = PACK_BASE_URL .. "logo.png" -- ลิงก์รูปโลโก้ (อัปโหลดชื่อ logo.png ไว้ที่เดียวกับแพ็ค หรือแก้ลิงก์ตรงนี้) เว้นว่าง "" = ไม่โหลด
 local LOGO_VERSION = 1    -- เปลี่ยนรูปใหม่แล้วอยากให้โหลดใหม่ ให้เพิ่มเลขนี้
-local ASK_BEFORE_DOWNLOAD = true -- true = ถามก่อนโหลดครั้งแรก (มีปุ่ม โหลดเลย / ยกเลิก)
+local ASK_BEFORE_DOWNLOAD = false -- true = ถามก่อนโหลดครั้งแรก (มีปุ่ม โหลดเลย / ยกเลิก)
 local PACKS = {
 	{ "RClothesPackV3_01.pack", 4512803 },
 	{ "RClothesPackV3_02.pack", 4519285 },
@@ -307,6 +306,167 @@ local REQUIRED_FILES = {
 	"11377850676.mesh", "11381019021.mesh", "11389496406.mesh", "11394330816.mesh", "11405661031.mesh",
 	"114358631982055.mesh", "11486064816.mesh", "11617724536.mesh", "11617724988.mesh", "11617988681.mesh",
 	"11617989163.mesh", "116742308897287.mesh", "11725817042.mesh", "11725817051.mesh", "11725818007.png",
+	"117979897155395.mesh", "118273968520530.mesh", "118417825061565.mesh", "119168308079386.mesh",
+	"12005265476.mesh", "12038926049.png", "12038931250.png", "121510175745378.mesh", "12157209535.mesh",
+	"124409748030346.mesh", "12488261246.mesh", "125202318335961.mesh", "12576150000.mesh", "12625658678.mesh",
+	"12662159629.mesh", "12662175794.png", "12720313083.mesh", "12755883933.mesh", "12776336375.mesh",
+	"12921742575.mesh", "12921743140.mesh", "13050350514.mesh", "13076200715.mesh", "13085030579.mesh",
+	"13181228593.mesh", "13181475635.mesh", "13181475636.mesh", "13181475662.mesh", "13181475663.mesh",
+	"132249088742638.mesh", "132922517258698.mesh", "133621335195542.mesh", "134989273944289.mesh",
+	"135377483286145.mesh", "135832822984550.mesh", "13755434958.mesh", "137558328898044.mesh",
+	"13779756939.mesh", "13779756984.mesh", "13779805157.mesh", "13779805168.mesh", "13779954418.png",
+	"137906463544311.mesh", "139687389487082.mesh", "140686130941738.mesh", "15333488402.mesh",
+	"15333488459.mesh", "15640279907.mesh", "15640502788.mesh", "15649620886.mesh", "15689547567.mesh",
+	"15689547573.mesh", "16235774309.png", "17108921539.mesh", "17108921543.mesh", "17108921573.mesh",
+	"17108921578.mesh", "17633723189.mesh", "17633756976.mesh", "17633771118.mesh", "17633784085.mesh",
+	"17645666081.mesh", "17645756055.mesh", "17873855280.mesh", "17873855289.mesh", "17873855309.mesh",
+	"17873855318.mesh", "17873855322.mesh", "187645444.png", "18890901224.mesh", "227430350.mesh",
+	"395191839.png", "4342469442.mesh", "4487737814.mesh", "4503276365.png", "4596067364.mesh",
+	"4729777667.mesh", "4803707231.mesh", "4857299880.mesh", "4932869451.mesh", "5270413632.mesh",
+	"5270413797.mesh", "5270413936.mesh", "5270415437.mesh", "5385291202.mesh", "5620377615.mesh",
+	"5971239783.mesh", "6143427747.mesh", "6143439194.mesh", "6237701996.png", "6237876025.mesh",
+	"6297176322.mesh", "6297229742.mesh", "6349489786.mesh", "6445852322.mesh", "6491183076.mesh",
+	"6552973009.mesh", "6552973038.png", "6567308335.mesh", "6567309030.mesh", "6667257628.png",
+	"6668707772.mesh", "6671745090.mesh", "6671818838.mesh", "6697964510.mesh", "6720355129.mesh",
+	"6721513769.mesh", "6721517477.mesh", "6745689310.mesh", "6747382163.mesh", "6755484302.mesh",
+	"6755486346.mesh", "6755487288.mesh", "6755487966.mesh", "6755488785.mesh", "6755489604.mesh",
+	"6755507454.mesh", "6755508155.mesh", "6755510910.mesh", "6755510955.png", "6755511825.mesh",
+	"6755512558.mesh", "6755512610.png", "6755513230.mesh", "6764749054.mesh", "6764807950.mesh",
+	"6771341341.mesh", "6771345897.mesh", "6771356972.mesh", "6773710025.mesh", "6858823726.mesh",
+	"6859161870.mesh", "6860787685.mesh", "6860788547.mesh", "6861074681.mesh", "6866262171.mesh",
+	"6866883591.mesh", "6866883603.png", "6867647037.mesh", "6885999097.mesh", "6888586040.png",
+	"6976475976.mesh", "7004863745.mesh", "7004864019.mesh", "7063311226.mesh", "709231552.png",
+	"70940280228860.mesh", "71484235609105.mesh", "7220038121.mesh", "7223274409.mesh", "7332360863.mesh",
+	"7332415457.mesh", "739677490.png", "74679705510743.mesh", "74969809748782.mesh", "75884203722318.mesh",
+	"7601850077.mesh", "7606070501.mesh", "76388853104288.mesh", "7660134717.mesh", "77243828023597.mesh",
+	"77284727360409.mesh", "7791686946.mesh", "7829803053.mesh", "7830502633.mesh", "7830512024.mesh",
+	"78553849357163.mesh", "79202531181173.mesh", "7980629618.mesh", "8131038954.png", "8154821502_boo1.mesh",
+	"8154822116_boo2.mesh", "8184647568.mesh", "8184767343.png", "8279606564.mesh", "8313398067.mesh",
+	"8313398285.mesh", "83504910801572.mesh", "83679944172074.mesh", "8371312822.mesh", "8447851356.mesh",
+	"8447877878.mesh", "8477756263 (1).mesh", "8477756263.mesh", "85193503766229.mesh", "85233396977100.mesh",
+	"8533956808.mesh", "8533957053.mesh", "8533957322.mesh", "8533957545.mesh", "8592346019.mesh",
+	"8592346452.mesh", "8609086938.mesh", "8609087425.mesh", "8708773284.mesh", "8708773488.mesh",
+	"8708773674.mesh", "8745487512.mesh", "8811986211.mesh", "8811987828.mesh", "8811988165.mesh",
+	"8811988447.mesh", "8863941262.mesh", "8863945719.mesh", "8863959589.mesh", "8863962668.mesh",
+	"8863964841.mesh", "8863966579.mesh", "8863982580.mesh", "8863985603.mesh", "8896526539.mesh",
+	"8896526740.mesh", "8896528338.mesh", "8896528503.mesh", "8914802954.mesh", "8915312502.mesh",
+	"8915312843.mesh", "8964755042.mesh", "8964769902.mesh", "8964769904.mesh", "8965126164.mesh",
+	"9020948490.mesh", "9033508047.mesh", "9033511985.mesh", "9033680123.mesh", "9033692280.mesh",
+	"9033714666.mesh", "9033822343.mesh", "9033858168.mesh", "9033874623.mesh", "9033906005.mesh",
+	"90596906849364.mesh", "9065282081.png", "9067190251.mesh", "9067191575.mesh", "9067214532.mesh",
+	"92232607522801.mesh", "92395350432537.mesh", "9286995426.mesh", "9329354422.mesh", "93314074748372.mesh",
+	"93789077116999.mesh", "9513009034.mesh", "9522843947.mesh", "95320080609346.mesh", "9533965499.mesh",
+	"9534436982.mesh", "9730141165.mesh", "9738589498.mesh", "9739471829.mesh", "9752288922.mesh",
+	"97919823001964.mesh", "9867233353.mesh", "9867233360.mesh", "9867233367.mesh", "99196487433776.mesh",
+	"OX_7115693161.mesh", "OX_7115703261.mesh", "RoCat Balls.mesh", "RoCat Cock.mesh", "RoCat Cocktip.mesh",
+	"Sound/Cum/1.mp3", "Sound/Cum/2.mp3", "Sound/Cum/3.mp3", "Sound/Cum/4.mp3", "Sound/Heal/Heal1.mp3",
+	"Sound/Heal/Heal2.mp3", "Sound/Heal/Heal3.mp3", "Sound/Heal/Heal4.mp3", "Sound/Moan/1.ogg",
+	"Sound/Moan/2.ogg", "Sound/Moan/3.ogg", "Sound/Moan/4.ogg", "Sound/Moan/5.ogg", "Sound/Moan/6.ogg",
+	"Sound/Moan/7.ogg", "Sound/Moan/8.ogg", "Sound/Slap/1.mp3", "Sound/Slap/2.mp3", "Sound/Slap/3.mp3",
+	"Sound/Slap/4.mp3", "Sound/Slap/5.mp3", "Sound/Slap/6.mp3", "Sound/Slap/7.mp3", "Sound/Slap/8.mp3",
+	"Sound/Slap/9.mp3", "Sound/Slap/Wet/1.wav", "Sound/Slap/Wet/2.wav", "Sound/Slap/Wet/3.wav",
+	"Sound/Slap/Wet/4.wav", "Sound/Slide/1.mp3", "Sound/Slide/2.mp3", "Sound/Slide/3.mp3", "Sound/Slide/4.mp3",
+	"Sound/Slide/5.mp3", "Sound/Slide/6.mp3", "Sound/Slide/7.mp3", "Sound/Slide/8.mp3", "Sound/Slide/9.mp3",
+	"Sound/Suck/1.mp3", "Sound/Suck/10.mp3", "Sound/Suck/11.mp3", "Sound/Suck/12.mp3", "Sound/Suck/13.mp3",
+	"Sound/Suck/14.mp3", "Sound/Suck/2.mp3", "Sound/Suck/3.mp3", "Sound/Suck/4.mp3", "Sound/Suck/5.mp3",
+	"Sound/Suck/6.mp3", "Sound/Suck/7.mp3", "Sound/Suck/8.mp3", "Sound/Suck/9.mp3", "Sound/Tear/Tear1.mp3",
+	"Sound/Tear/Tear2.mp3", "Sound/Tear/Tear3.mp3", "colorableFreckles.png", "easter_balls_better.png",
+	"leftlegtype2.mesh", "load.png", "loadv3.png", "loadv9.png", "rightlegtype2.mesh",
+}
+
+local LOADER_FAILED = false
+do
+	local gui, status
+	local okL, errL = pcall(function()
+		local function MissingFiles()
+			local list = {}
+			for _, name in ipairs(REQUIRED_FILES) do
+				if not (isfile and isfile(FOLDER .. "/" .. name)) then table.insert(list, name) end
+			end
+			return list
+		end
+		local function PackMarker(i) return FOLDER .. "/_done_" .. string.format("%02d", i) end
+
+		-- ---------- หน้าจอ (ดีไซน์มินิมอล: โลโก้ + ลูกกลมเรืองแสงลอยขึ้น + แถบบาง + เครดิตสลับ) ----------
+		local TweenService = game:GetService("TweenService")
+		local function circle(f) Instance.new("UICorner", f).CornerRadius = UDim.new(1, 0) end
+		gui = Instance.new("ScreenGui")
+		gui.Name = "RoClothesLoader"
+		gui.IgnoreGuiInset = true
+		gui.DisplayOrder = 999999
+		gui.ResetOnSpawn = false
+		gui.Parent = game:GetService("CoreGui")
+		local bg = Instance.new("Frame", gui)
+		bg.Size = UDim2.new(1, 0, 1, 0)
+		bg.BackgroundColor3 = Color3.new(1, 1, 1)
+		bg.BorderSizePixel = 0
+		bg.Active = true
+		local grad = Instance.new("UIGradient", bg)
+		grad.Rotation = 90
+		grad.Color = ColorSequence.new(Color3.fromRGB(16, 16, 20), Color3.fromRGB(0, 0, 0))
+
+		-- ลูกกลมเรืองแสงเล็กๆ ลอยขึ้นช้าๆ
+		local fx = Instance.new("Frame", bg)
+		fx.Size = UDim2.new(1, 0, 1, 0)
+		fx.BackgroundTransparency = 1
+		fx.ClipsDescendants = true
+		fx.ZIndex = 1
+		task.spawn(function()
+			local rng = Random.new()
+			local alive = 0
+			while gui and gui.Parent do
+				if alive < 22 then
+					alive += 1
+					local size = rng:NextInteger(3, 8)
+					local x = rng:NextNumber(0.03, 0.97)
+					local dur = rng:NextNumber(6, 11)
+					local orb = Instance.new("Frame")
+					orb.AnchorPoint = Vector2.new(0.5, 0.5)
+					orb.Size = UDim2.fromOffset(size, size)
+					orb.Position = UDim2.new(x, 0, 1.05, 0)
+					orb.BackgroundColor3 = Color3.fromRGB(235, 235, 240)
+					orb.BackgroundTransparency = rng:NextNumber(0.25, 0.6)
+					orb.BorderSizePixel = 0
+					orb.ZIndex = 1
+					circle(orb)
+					local halo = Instance.new("Frame", orb)
+					halo.AnchorPoint = Vector2.new(0.5, 0.5)
+					halo.Position = UDim2.new(0.5, 0, 0.5, 0)
+					halo.Size = UDim2.new(3.2, 0, 3.2, 0)
+					halo.BackgroundColor3 = orb.BackgroundColor3
+					halo.BackgroundTransparency = 0.9
+					halo.BorderSizePixel = 0
+					circle(halo)
+					orb.Parent = fx
+					local info = TweenInfo.new(dur, Enum.EasingStyle.Sine, Enum.EasingDirection.Out)
+					local t = TweenService:Create(orb, info, { Position = UDim2.new(x + rng:NextNumber(-0.05, 0.05), 0, -0.08, 0), BackgroundTransparency = 1 })
+					TweenService:Create(halo, info, { BackgroundTransparency = 1 }):Play()
+					t.Completed:Connect(function()
+						alive -= 1
+						orb:Destroy()
+					end)
+					t:Play()
+				end
+				task.wait(rng:NextNumber(0.15, 0.35))
+			end
+		end)
+
+		-- โลโก้ (รูปจาก LOGO_B64 ถ้าไม่มีใช้วงแหวนไปก่อน) + แสงเรืองที่เต้นช้าๆ
+		local function b64decode(data)
+			local okB, res = pcall(function()
+				if crypt and crypt.base64decode then return crypt.base64decode(data) end
+				if base64_decode then return base64_decode(data) end
+				if base64 and base64.decode then return base64.decode(data) end
+			end)
+			if okB and type(res) == "string" and #res > 0 then return res end
+			local chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+			local map = {}
+			for k = 1, 64 do map[chars:byte(k)] = k - 1 end
+			local out, n, buf, bits = {}, 0, 0, 0
+			for k = 1, #data do
+				local v = map[data:byte(k)]
+				if v then
+					buf = buf *  "11725818007.png",
 	"117979897155395.mesh", "118273968520530.mesh", "118417825061565.mesh", "119168308079386.mesh",
 	"12005265476.mesh", "12038926049.png", "12038931250.png", "121510175745378.mesh", "12157209535.mesh",
 	"124409748030346.mesh", "12488261246.mesh", "125202318335961.mesh", "12576150000.mesh", "12625658678.mesh",
